@@ -79,3 +79,4 @@ Add transaction costs to evaluate realistic performance.
 Introduce Monte Carlo simulations for stress testing.
 Expand to real market data (S&P 500, NIFTY, IDX Composite).
 # Author
+Rabiya Farheen MSc Data Science, Technical University of Braunschweig, Germany
